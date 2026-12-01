@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# Contoh menjalankan game. Salin ke run.sh dan isi kredensial lokalmu.
+# JANGAN commit run.sh yang berisi kredensial asli.
+
+export DB_DSN='user:password@tcp(127.0.0.1:3306)/game_rpg?parseTime=true'
+
+cd "$(dirname "$0")/../.." || exit 1
+go run ./tugas/game_ksatria
