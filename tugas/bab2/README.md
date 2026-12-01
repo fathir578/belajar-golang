@@ -7,11 +7,17 @@ Ringkasan materi: struktur minimal program Go, peran `package`, `import`, dan `f
 - Memahami fungsi `package main` dan `func main()`.
 - Bisa mengimpor dan memakai package `fmt`.
 
+## Kode Program
+Kode contoh untuk bab ini ada di [`main.go`](main.go).
+
 ## Cara Menjalankan
-Tambahkan file `main.go` di folder ini, lalu jalankan:
 
 ```bash
 go run ./tugas/bab2
 ```
+
+## Screenshot Output
+
+![Menjalankan program Hello World](screenshots/01-run-main-go.png)
 
 Sumber: https://santrikoding.com/belajar-golang-dasar-2-struktur-dasar-program-golang
