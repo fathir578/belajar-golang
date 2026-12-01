@@ -1,17 +1,24 @@
 # Bab 4 — Variable
 
-Ringkasan materi: cara mendeklarasikan variable dengan `var` dan `:=`, deklarasi banyak variable, serta cakupan (scope) variable.
+Ringkasan materi: cara mendeklarasikan variabel di Go dengan `var`, type inference, short declaration `:=`, multiple declaration, penggantian nilai, dan variabel di luar fungsi.
 
 ## Tujuan Pembelajaran
-- Mendeklarasikan variable dengan `var` dan short declaration `:=`.
-- Memahami deklarasi banyak variable sekaligus.
-- Memahami zero value dan scope variable.
+- Mendeklarasikan variabel dengan `var` dan short declaration `:=`.
+- Memahami type inference dan zero value.
+- Mendeklarasikan beberapa variabel sekaligus.
+- Memahami cara mengganti nilai variabel dan variabel di luar fungsi.
+
+## Kode Program
+Kode contoh untuk bab ini ada di [`main.go`](main.go).
 
 ## Cara Menjalankan
-Tambahkan file `main.go` di folder ini, lalu jalankan:
 
 ```bash
 go run ./tugas/bab4
 ```
+
+## Screenshot Output
+
+![Output program variable](screenshots/01-run-main-go.png)
 
 Sumber: https://santrikoding.com/belajar-golang-dasar-4-variable
