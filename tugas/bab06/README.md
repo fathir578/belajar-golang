@@ -11,7 +11,7 @@ Ringkasan materi: operator aritmatika, perbandingan, logika, assignment, dan bit
 Tambahkan file `main.go` di folder ini, lalu jalankan:
 
 ```bash
-go run ./tugas/bab6
+go run ./tugas/bab06
 ```
 
 Sumber: https://santrikoding.com/belajar-golang-dasar-6-operator

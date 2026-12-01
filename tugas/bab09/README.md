@@ -11,7 +11,7 @@ Ringkasan materi: konsep pointer di Go, operator `&` (alamat) dan `*` (dereferen
 Tambahkan file `main.go` di folder ini, lalu jalankan:
 
 ```bash
-go run ./tugas/bab9
+go run ./tugas/bab09
 ```
 
 Sumber: https://santrikoding.com/belajar-golang-dasar-9-pointer

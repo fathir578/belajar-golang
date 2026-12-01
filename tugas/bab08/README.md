@@ -11,7 +11,7 @@ Ringkasan materi: membuat dan memanggil function, parameter, nilai balik (termas
 Tambahkan file `main.go` di folder ini, lalu jalankan:
 
 ```bash
-go run ./tugas/bab8
+go run ./tugas/bab08
 ```
 
 Sumber: https://santrikoding.com/belajar-golang-dasar-8-function

@@ -21,7 +21,7 @@ Kode contoh Hello World ada di [`main.go`](main.go).
 ## Cara Menjalankan
 
 ```bash
-go run ./tugas/bab1
+go run ./tugas/bab01
 ```
 
 ## Screenshot Output

@@ -11,7 +11,7 @@ Ringkasan materi: mengatur alur program dengan `if`/`else`, `switch`, dan perula
 Tambahkan file `main.go` di folder ini, lalu jalankan:
 
 ```bash
-go run ./tugas/bab7
+go run ./tugas/bab07
 ```
 
 Sumber: https://santrikoding.com/belajar-golang-dasar-7-control-flow-if-switch-loop

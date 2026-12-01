@@ -14,7 +14,7 @@ Kode contoh untuk bab ini ada di [`main.go`](main.go).
 ## Cara Menjalankan
 
 ```bash
-go run ./tugas/bab3
+go run ./tugas/bab03
 ```
 
 ## Screenshot Output
