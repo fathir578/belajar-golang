@@ -1,23 +1,31 @@
 # Bab 1 — Pengenalan & Instalasi Golang
 
-Ringkasan materi: mengenal bahasa Go, alasan memakainya, cara instalasi di Windows/macOS/Linux, mengecek hasil instalasi, dan membuat program pertama Hello World.
+Ringkasan materi: pengenalan Golang, instalasi Go, dan cara menjalankan program Go pertama.
 
 ## Tujuan Pembelajaran
-- Memahami apa itu Golang dan kegunaannya.
-- Berhasil menginstal Go dan mengecek versinya.
-- Menjalankan program Hello World pertama.
+- Memahami apa itu Golang.
+- Memastikan Go sudah terinstal dengan benar.
+- Menjalankan program Go pertama.
 
-## Langkah Praktik
-1. Unduh dan instal Go dari https://go.dev/dl
-2. Cek instalasi: `go version`
-3. Buat folder project dan file `main.go`
-4. Jalankan program: `go run main.go`
+## Cek Instalasi Go
 
-## Screenshot
+```bash
+go version
+```
+
 ![Cek instalasi Go](screenshots/01-check-go-version.png)
 
-![Membuat project dan menampilkan main.go](screenshots/02-create-project-and-source.png)
+## Kode Program
+Kode contoh Hello World ada di [`main.go`](main.go).
 
-![Menjalankan program Hello World](screenshots/03-hello-world-output.png)
+## Cara Menjalankan
 
-Sumber: https://santrikoding.com/belajar-golang-dasar-1-pengenalan-installasi-golang
+```bash
+go run ./tugas/bab1
+```
+
+## Screenshot Output
+
+![Output Hello World](screenshots/02-run-main-go.png)
+
+Sumber: https://santrikoding.com/belajar-golang-dasar-1-pengenalan-golang
