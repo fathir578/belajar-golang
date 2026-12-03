@@ -1,17 +1,17 @@
-# Bab 13 — Interface
+# Chapter 13 — Interfaces
 
-Ringkasan materi: **interface** adalah kumpulan definisi method tanpa implementasi. Struct yang punya method sesuai definisi interface otomatis mengimplementasikannya — tanpa deklarasi eksplisit seperti `implements` di Java.
+Summary: an **interface** is a set of method definitions without implementations. Any struct that has methods matching the interface definition automatically implements it — without an explicit declaration like `implements` in Java.
 
-## Tujuan Pembelajaran
-- Memahami apa itu interface sebagai kontrak method.
-- Memahami implementasi interface secara **implisit** di Golang.
-- Memakai interface untuk **polymorphism**.
-- Memakai **interface kosong** (`interface{}` / `any`) dan type assertion/type switch.
+## Learning Objectives
+- Understand what an interface is as a method contract.
+- Understand **implicit** interface implementation in Golang.
+- Use interfaces for **polymorphism**.
+- Use the **empty interface** (`interface{}` / `any`) and type assertion/type switch.
 
-## Poin Penting
+## Key Points
 
-### Apa itu interface?
-Interface hanya berisi daftar method (tanpa isi). Tipe apa pun yang punya method tersebut otomatis memenuhi interface.
+### What is an interface?
+An interface only contains a list of methods (without bodies). Any type that has those methods automatically satisfies the interface.
 
 ```go
 type BisaBerjalan interface {
@@ -19,28 +19,28 @@ type BisaBerjalan interface {
 }
 ```
 
-### Contoh implementasi implisit
+### Implicit implementation example
 ```go
 type Manusia struct{ Nama string }
 type Robot struct{ Kode string }
 
-func (m Manusia) Jalan() { fmt.Println(m.Nama, "sedang berjalan") }
-func (r Robot)  Jalan() { fmt.Println("Robot", r.Kode, "berjalan otomatis") }
+func (m Manusia) Jalan() { fmt.Println(m.Nama, "is walking") }
+func (r Robot)  Jalan() { fmt.Println("Robot", r.Kode, "walks automatically") }
 ```
-Karena keduanya punya method `Jalan()`, otomatis mengimplementasikan `BisaBerjalan` — tanpa `implements`.
+Because both have the `Jalan()` method, they automatically implement `BisaBerjalan` — no `implements` needed.
 
-### Menggunakan interface (polymorphism)
+### Using interfaces (polymorphism)
 ```go
 func Gerakkan(b BisaBerjalan) {
     b.Jalan()
 }
 
-Gerakkan(Manusia{Nama: "Andi"}) // Andi sedang berjalan
-Gerakkan(Robot{Kode: "RX-01"})  // Robot RX-01 berjalan otomatis
+Gerakkan(Manusia{Nama: "Andi"}) // Andi is walking
+Gerakkan(Robot{Kode: "RX-01"})  // Robot RX-01 walks automatically
 ```
 
-### Interface kosong (`interface{}`)
-Menerima sembarang tipe data (mirip `any` di TypeScript atau `Object` di Java). Untuk mengakses nilai aslinya, pakai **type assertion** atau **type switch**.
+### Empty interface (`interface{}`)
+Accepts any data type (similar to `any` in TypeScript or `Object` in Java). To access the actual value, use a **type assertion** or **type switch**.
 
 ```go
 func CetakData(data interface{}) {
@@ -57,16 +57,16 @@ func CekTipe(data interface{}) {
 }
 ```
 
-### Kenapa interface penting?
-Interface bikin program lebih **modular**, **mudah diuji**, dan **fleksibel** menghadapi perubahan. Implementasinya otomatis selama method-nya cocok, tanpa deklarasi tambahan.
+### Why do interfaces matter?
+Interfaces make programs more **modular**, **easy to test**, and **flexible** in the face of change. Implementation is automatic as long as the methods match, with no additional declarations.
 
-## Cara Menjalankan
+## How to Run
 ```bash
 go run ./tugas/bab13
 ```
 
-## Struktur Folder
-- `main.go` — kode contoh interface (implementasi implisit, polymorphism, interface kosong, type switch).
-- `screenshots/` — screenshot hasil `go run ./tugas/bab13`.
+## Folder Structure
+- `main.go` — interface example code (implicit implementation, polymorphism, empty interface, type switch).
+- `screenshots/` — screenshot of the `go run ./tugas/bab13` output.
 
-Sumber: https://santrikoding.com/belajar-golang-dasar-13-interface
+Source: https://santrikoding.com/belajar-golang-dasar-13-interface

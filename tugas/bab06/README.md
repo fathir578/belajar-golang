@@ -1,17 +1,17 @@
-# Bab 6 — Operator
+# Chapter 6 — Operators
 
-Ringkasan materi: operator aritmatika, perbandingan, logika, assignment, dan bitwise pada Go.
+Summary: arithmetic, comparison, logical, assignment, and bitwise operators in Go.
 
-## Tujuan Pembelajaran
-- Memakai operator aritmatika (`+`, `-`, `*`, `/`, `%`).
-- Memakai operator perbandingan dan logika.
-- Memahami operator assignment dan bitwise.
+## Learning Objectives
+- Use arithmetic operators (`+`, `-`, `*`, `/`, `%`).
+- Use comparison and logical operators.
+- Understand assignment and bitwise operators.
 
-## Cara Menjalankan
-Tambahkan file `main.go` di folder ini, lalu jalankan:
+## How to Run
+Add a `main.go` file in this folder, then run:
 
 ```bash
 go run ./tugas/bab06
 ```
 
-Sumber: https://santrikoding.com/belajar-golang-dasar-6-operator
+Source: https://santrikoding.com/belajar-golang-dasar-6-operator

@@ -1,17 +1,17 @@
-# Bab 7 — Control Flow (if, switch, loop)
+# Chapter 7 — Control Flow (if, switch, loop)
 
-Ringkasan materi: mengatur alur program dengan `if`/`else`, `switch`, dan perulangan `for`, termasuk `break`, `continue`, dan `range`.
+Summary: controlling program flow with `if`/`else`, `switch`, and `for` loops, including `break`, `continue`, and `range`.
 
-## Tujuan Pembelajaran
-- Memakai percabangan `if`/`else`.
-- Memakai `switch` untuk banyak kondisi.
-- Memahami perulangan `for` dan variasinya.
+## Learning Objectives
+- Use `if`/`else` branching.
+- Use `switch` for multiple conditions.
+- Understand `for` loops and their variations.
 
-## Cara Menjalankan
-Tambahkan file `main.go` di folder ini, lalu jalankan:
+## How to Run
+Add a `main.go` file in this folder, then run:
 
 ```bash
 go run ./tugas/bab07
 ```
 
-Sumber: https://santrikoding.com/belajar-golang-dasar-7-control-flow-if-switch-loop
+Source: https://santrikoding.com/belajar-golang-dasar-7-control-flow-if-switch-loop

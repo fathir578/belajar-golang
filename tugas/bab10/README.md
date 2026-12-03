@@ -1,17 +1,17 @@
-# Bab 10 — Array, Slice dan Map
+# Chapter 10 — Arrays, Slices and Maps
 
-Ringkasan materi: perbedaan array, slice, dan map, operasi `append`, `len`/`cap`, serta operasi dasar pada map.
+Summary: the differences between arrays, slices, and maps, `append` operations, `len`/`cap`, and basic map operations.
 
-## Tujuan Pembelajaran
-- Memahami perbedaan array, slice, dan map.
-- Memakai `append`, `len`, dan `cap` pada slice.
-- Melakukan operasi tambah, ambil, cek, dan hapus pada map.
+## Learning Objectives
+- Understand the differences between arrays, slices, and maps.
+- Use `append`, `len`, and `cap` on slices.
+- Perform add, get, check, and delete operations on maps.
 
-## Cara Menjalankan
-Tambahkan file `main.go` di folder ini, lalu jalankan:
+## How to Run
+Add a `main.go` file in this folder, then run:
 
 ```bash
 go run ./tugas/bab10
 ```
 
-Sumber: https://santrikoding.com/belajar-golang-dasar-10-array-slice-dan-map
+Source: https://santrikoding.com/belajar-golang-dasar-10-array-slice-dan-map

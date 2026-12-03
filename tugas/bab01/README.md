@@ -1,31 +1,31 @@
-# Bab 1 — Pengenalan & Instalasi Golang
+# Chapter 1 — Introduction & Golang Installation
 
-Ringkasan materi: pengenalan Golang, instalasi Go, dan cara menjalankan program Go pertama.
+Summary: an introduction to Golang, installing Go, and how to run your first Go program.
 
-## Tujuan Pembelajaran
-- Memahami apa itu Golang.
-- Memastikan Go sudah terinstal dengan benar.
-- Menjalankan program Go pertama.
+## Learning Objectives
+- Understand what Golang is.
+- Make sure Go is installed correctly.
+- Run your first Go program.
 
-## Cek Instalasi Go
+## Check Go Installation
 
 ```bash
 go version
 ```
 
-![Cek instalasi Go](screenshots/01-check-go-version.png)
+![Check Go installation](screenshots/01-check-go-version.png)
 
-## Kode Program
-Kode contoh Hello World ada di [`main.go`](main.go).
+## Program Code
+The Hello World example code is in [`main.go`](main.go).
 
-## Cara Menjalankan
+## How to Run
 
 ```bash
 go run ./tugas/bab01
 ```
 
-## Screenshot Output
+## Output Screenshot
 
-![Output Hello World](screenshots/02-run-main-go.png)
+![Hello World output](screenshots/02-run-main-go.png)
 
-Sumber: https://santrikoding.com/belajar-golang-dasar-1-pengenalan-golang
+Source: https://santrikoding.com/belajar-golang-dasar-1-pengenalan-golang

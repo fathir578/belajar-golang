@@ -1,24 +1,24 @@
-# Bab 5 — Konstanta
+# Chapter 5 — Constants
 
-Ringkasan materi: konstanta di Go menggunakan `const`, konstanta bertipe/tanpa tipe, grup konstanta, dan `iota`.
+Summary: constants in Go using `const`, typed/untyped constants, constant groups, and `iota`.
 
-## Tujuan Pembelajaran
-- Mendeklarasikan konstanta dengan `const`.
-- Memahami perbedaan konstanta bertipe dan tanpa tipe.
-- Mendeklarasikan grup konstanta.
-- Menggunakan `iota` untuk nilai berurutan.
+## Learning Objectives
+- Declare constants with `const`.
+- Understand the difference between typed and untyped constants.
+- Declare constant groups.
+- Use `iota` for sequential values.
 
-## Kode Program
-Kode contoh untuk bab ini ada di [`main.go`](main.go).
+## Program Code
+The example code for this chapter is in [`main.go`](main.go).
 
-## Cara Menjalankan
+## How to Run
 
 ```bash
 go run ./tugas/bab05
 ```
 
-## Screenshot Output
+## Output Screenshot
 
-![Output program konstanta](screenshots/01-run-main-go.png)
+![Constants program output](screenshots/01-run-main-go.png)
 
-Sumber: https://santrikoding.com/belajar-golang-dasar-5-konstanta
+Source: https://santrikoding.com/belajar-golang-dasar-5-konstanta

@@ -1,17 +1,17 @@
-# Bab 9 — Pointer
+# Chapter 9 — Pointers
 
-Ringkasan materi: konsep pointer di Go, operator `&` (alamat) dan `*` (dereference), serta mengubah nilai lewat pointer.
+Summary: the pointer concept in Go, the `&` (address) and `*` (dereference) operators, and modifying values through pointers.
 
-## Tujuan Pembelajaran
-- Memahami apa itu pointer dan alamat memori.
-- Memakai operator `&` dan `*`.
-- Mengirim data ke function lewat pointer (pass by reference).
+## Learning Objectives
+- Understand what a pointer and a memory address are.
+- Use the `&` and `*` operators.
+- Pass data to functions via pointers (pass by reference).
 
-## Cara Menjalankan
-Tambahkan file `main.go` di folder ini, lalu jalankan:
+## How to Run
+Add a `main.go` file in this folder, then run:
 
 ```bash
 go run ./tugas/bab09
 ```
 
-Sumber: https://santrikoding.com/belajar-golang-dasar-9-pointer
+Source: https://santrikoding.com/belajar-golang-dasar-9-pointer

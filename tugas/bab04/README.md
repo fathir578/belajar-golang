@@ -1,24 +1,24 @@
-# Bab 4 — Variable
+# Chapter 4 — Variables
 
-Ringkasan materi: cara mendeklarasikan variabel di Go dengan `var`, type inference, short declaration `:=`, multiple declaration, penggantian nilai, dan variabel di luar fungsi.
+Summary: how to declare variables in Go with `var`, type inference, short declaration `:=`, multiple declaration, reassigning values, and variables outside functions.
 
-## Tujuan Pembelajaran
-- Mendeklarasikan variabel dengan `var` dan short declaration `:=`.
-- Memahami type inference dan zero value.
-- Mendeklarasikan beberapa variabel sekaligus.
-- Memahami cara mengganti nilai variabel dan variabel di luar fungsi.
+## Learning Objectives
+- Declare variables with `var` and short declaration `:=`.
+- Understand type inference and zero value.
+- Declare multiple variables at once.
+- Understand how to reassign variable values and variables outside functions.
 
-## Kode Program
-Kode contoh untuk bab ini ada di [`main.go`](main.go).
+## Program Code
+The example code for this chapter is in [`main.go`](main.go).
 
-## Cara Menjalankan
+## How to Run
 
 ```bash
 go run ./tugas/bab04
 ```
 
-## Screenshot Output
+## Output Screenshot
 
-![Output program variable](screenshots/01-run-main-go.png)
+![Variables program output](screenshots/01-run-main-go.png)
 
-Sumber: https://santrikoding.com/belajar-golang-dasar-4-variable
+Source: https://santrikoding.com/belajar-golang-dasar-4-variable

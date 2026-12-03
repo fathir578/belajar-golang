@@ -1,17 +1,17 @@
-# Bab 8 — Function
+# Chapter 8 — Functions
 
-Ringkasan materi: membuat dan memanggil function, parameter, nilai balik (termasuk multiple return), variadic, serta fungsi rekursif dan closure.
+Summary: creating and calling functions, parameters, return values (including multiple returns), variadic, as well as recursive functions and closures.
 
-## Tujuan Pembelajaran
-- Membuat function dengan parameter dan nilai balik.
-- Memakai multiple return dan variadic.
-- Memahami closure dan rekursif.
+## Learning Objectives
+- Create functions with parameters and return values.
+- Use multiple returns and variadic.
+- Understand closures and recursion.
 
-## Cara Menjalankan
-Tambahkan file `main.go` di folder ini, lalu jalankan:
+## How to Run
+Add a `main.go` file in this folder, then run:
 
 ```bash
 go run ./tugas/bab08
 ```
 
-Sumber: https://santrikoding.com/belajar-golang-dasar-8-function
+Source: https://santrikoding.com/belajar-golang-dasar-8-function

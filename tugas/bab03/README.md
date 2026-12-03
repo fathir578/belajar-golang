@@ -1,24 +1,24 @@
-# Bab 3 — Tipe Data Dasar
+# Chapter 3 — Basic Data Types
 
-Ringkasan materi: tipe data dasar Go seperti integer, float, string, boolean, zero value, dan konversi tipe data.
+Summary: basic Go data types such as integer, float, string, boolean, zero value, and type conversion.
 
-## Tujuan Pembelajaran
-- Mengenal tipe data dasar pada Go (integer, float, string, boolean).
-- Memahami deklarasi tanpa tipe eksplisit (type inference).
-- Memahami konsep zero value.
-- Melakukan konversi tipe data secara eksplisit.
+## Learning Objectives
+- Get to know the basic data types in Go (integer, float, string, boolean).
+- Understand declaration without an explicit type (type inference).
+- Understand the concept of zero value.
+- Perform explicit type conversion.
 
-## Kode Program
-Kode contoh untuk bab ini ada di [`main.go`](main.go).
+## Program Code
+The example code for this chapter is in [`main.go`](main.go).
 
-## Cara Menjalankan
+## How to Run
 
 ```bash
 go run ./tugas/bab03
 ```
 
-## Screenshot Output
+## Output Screenshot
 
-![Output program tipe data dasar](screenshots/01-run-main-go.png)
+![Basic data types program output](screenshots/01-run-main-go.png)
 
-Sumber: https://santrikoding.com/belajar-golang-dasar-3-tipe-data-dasar
+Source: https://santrikoding.com/belajar-golang-dasar-3-tipe-data-dasar

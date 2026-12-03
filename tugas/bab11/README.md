@@ -1,17 +1,17 @@
-# Bab 11 — Struct
+# Chapter 11 — Structs
 
-Ringkasan materi: mendefinisikan struct, membuat nilai struct, mengakses field, serta struct bersarang dan anonymous struct.
+Summary: defining structs, creating struct values, accessing fields, as well as nested structs and anonymous structs.
 
-## Tujuan Pembelajaran
-- Mendefinisikan struct dan field-nya.
-- Membuat nilai struct dengan literal dan mengakses field.
-- Memahami nested struct dan anonymous struct.
+## Learning Objectives
+- Define structs and their fields.
+- Create struct values with literals and access fields.
+- Understand nested structs and anonymous structs.
 
-## Cara Menjalankan
-Tambahkan file `main.go` di folder ini, lalu jalankan:
+## How to Run
+Add a `main.go` file in this folder, then run:
 
 ```bash
 go run ./tugas/bab11
 ```
 
-Sumber: https://santrikoding.com/belajar-golang-dasar-11-struct
+Source: https://santrikoding.com/belajar-golang-dasar-11-struct

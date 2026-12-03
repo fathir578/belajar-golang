@@ -1,43 +1,43 @@
-# Game Ksatria (RPG CLI)
+# Game Ksatria (CLI RPG)
 
-Game RPG terminal sederhana berbasis Go + MySQL. Pemain bisa memilih ksatria & senjata, lalu bertarung melawan monster secara bergiliran.
+A simple terminal RPG game built with Go + MySQL. Players can choose a knight & weapon, then battle monsters turn by turn.
 
-## Fitur
-- Tambah/list ksatria dan senjata (tersimpan di MySQL)
-- Pilih ksatria & senjata sebelum bertarung
-- Pertarungan ronde-per-ronde melawan monster
+## Features
+- Add/list knights and weapons (stored in MySQL)
+- Choose a knight & weapon before battling
+- Round-by-round battles against monsters
 
-## Struktur File
-- `main.go` - menu utama & entry point
-- `db.go` - koneksi DB, migrasi tabel, query CRUD
-- `game.go` - logika pertarungan
-- `input.go` - helper input terminal
-- `models.go` - struct/model data
+## File Structure
+- `main.go` - main menu & entry point
+- `db.go` - DB connection, table migration, CRUD queries
+- `game.go` - battle logic
+- `input.go` - terminal input helpers
+- `models.go` - data structs/models
 
-## Prasyarat
-- Go terpasang
-- MySQL berjalan
-- Environment variable `DB_DSN` terisi
+## Prerequisites
+- Go installed
+- MySQL running
+- `DB_DSN` environment variable set
 
-## Konfigurasi
+## Configuration
 
-Salin contoh env, isi DSN lokalmu (jangan commit kredensial asli):
+Copy the env example and fill in your local DSN (never commit real credentials):
 
 ```bash
 cp tugas/game_ksatria/run.sh.example tugas/game_ksatria/run.sh
-# edit run.sh, isi DB_DSN
+# edit run.sh, fill in DB_DSN
 ```
 
-Atau export langsung:
+Or export it directly:
 
 ```bash
 export DB_DSN='user:password@tcp(127.0.0.1:3306)/game_rpg?parseTime=true'
 ```
 
-## Cara Menjalankan
+## How to Run
 
 ```bash
 DB_DSN='user:password@tcp(127.0.0.1:3306)/game_rpg?parseTime=true' go run ./tugas/game_ksatria
 ```
 
-> `run.sh` sengaja tidak di-commit karena bisa berisi kredensial lokal.
+> `run.sh` is intentionally not committed because it may contain local credentials.

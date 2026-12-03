@@ -1,23 +1,23 @@
-# Bab 2 — Struktur Dasar Program Golang
+# Chapter 2 — Basic Structure of a Golang Program
 
-Ringkasan materi: struktur minimal program Go, peran `package`, `import`, dan `func main()`, serta penggunaan package `fmt`.
+Summary: the minimal structure of a Go program, the role of `package`, `import`, and `func main()`, and using the `fmt` package.
 
-## Tujuan Pembelajaran
-- Memahami struktur dasar sebuah program Go.
-- Memahami fungsi `package main` dan `func main()`.
-- Bisa mengimpor dan memakai package `fmt`.
+## Learning Objectives
+- Understand the basic structure of a Go program.
+- Understand `package main` and `func main()`.
+- Import and use the `fmt` package.
 
-## Kode Program
-Kode contoh untuk bab ini ada di [`main.go`](main.go).
+## Program Code
+The example code for this chapter is in [`main.go`](main.go).
 
-## Cara Menjalankan
+## How to Run
 
 ```bash
 go run ./tugas/bab02
 ```
 
-## Screenshot Output
+## Output Screenshot
 
-![Menjalankan program Hello World](screenshots/01-run-main-go.png)
+![Running the Hello World program](screenshots/01-run-main-go.png)
 
-Sumber: https://santrikoding.com/belajar-golang-dasar-2-struktur-dasar-program-golang
+Source: https://santrikoding.com/belajar-golang-dasar-2-struktur-dasar-program-golang
