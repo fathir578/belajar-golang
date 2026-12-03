@@ -26,4 +26,13 @@ func main() {
 	fmt.Printf("%d > %d: %t\n", a, b, a > b)
 	fmt.Printf("%d <= %d: %t\n", a, b, a <= b)
 	fmt.Printf("%d >= %d: %t\n", a, b, a >= b)
+
+	fmt.Println("=====Operator Logika======")
+
+	p := true
+	q := false
+
+	fmt.Printf("%t && %t = %t\n", p, q, p && q)
+	fmt.Printf("%t || %t = %t\n", p, q, p || q)
+	fmt.Printf("!%t = %t\n", p, !p)
 }
